@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">GhibliDemo</string>
+    <string name="device_not_connected_internet">Error device has no connection to internet</string>
+    <string name="not_found_error">Error reaching server</string>
+    <string name="unknown_error">Error unknown error</string>
+    <string name="error_service">Error: Server Error</string>
+    <string name="film_poster">Film Poster Image</string>
+    <string name="film_rating_label">Rating:</string>
+    <string name="film_rating_chip">🍅 %1$s%%</string>
+    <string name="film_date_time_info">%1$s • %2$s min</string>
+    <string name="film_original_title_detail">Original title: %1$s</string>
+    <string name="film_director_detail">Director: %1$s</string>
+    <string name="film_producer_detail">Producer: %1$s</string>
+    <string name="film_release_date_detail">Release: %1$s</string>
+    <string name="film_running_time_detail">Running Time: %1$s</string>
+    <string name="more_details_film">More Details</string>
+    <string name="less_details_film">Less Details</string>
+    <string name="back_to_films">Back to films</string>
+    <string name="error_showing_film">Error showing film, film not found</string>
+    <string name="ghibli">GHIBLI</string>
+    <string name="film_library">Films</string>
+    <string name="recent_section">Recents</string>
+    <string name="ranked_section">Best ranked</string>
+    <string name="hidden_section">Hidden Gems</string>
+    <string name="error_refreshing">Error Refreshing film library</string>
+    <string name="retry">Retry</string>
+</resources>
